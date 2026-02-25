@@ -46,7 +46,7 @@ function App() {
   const [error, setError] = useState(null);
   const [showSearch, setShowSearch] = useState(false);
 
-  const YOUTUBE_API_KEY = 'AIzaSyDpNHiciUbeMLVwtmv2OocCaCTX03y0';
+
 
   const fetchReactions = async (searchQuery) => {
   if (!searchQuery.trim()) {
